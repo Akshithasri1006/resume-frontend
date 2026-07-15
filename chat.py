@@ -2,7 +2,7 @@ import gradio as gr
 import requests
 
 # FastAPI Backend URL
-API_URL = "http://localhost:8000/generate-objective"
+API_URL = "https://resume-backend-ia5j.onrender.com"
 
 
 def generate_resume_objective(name,job_role,skills,experience,education,career_goal,):
